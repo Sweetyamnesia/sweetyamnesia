@@ -66,7 +66,7 @@ Lors de mon expérience à l'Inria, j'ai travaillé au sein d'une équipe de che
 | Développement | C#, ASP.NET Core, REST API |
 | Données et authentification | MySQL, Firebase Authentication |
 | Outils | Git, GitHub, GitLab, Postman |
-| Notions | C, Python, JavaScript, HTML/CSS, Docker |
+| Bases | C, Python, JavaScript, HTML/CSS, Docker |
 
 ---
 
